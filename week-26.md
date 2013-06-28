@@ -13,11 +13,10 @@
 
 [week 27](https://github.com/yvancouver/Workflow/wiki/week-27)
 
-**Comments**
-* Bootcamps
-** Make names tags
-** Install/download course requirement
-
+# **Comments**
+## **Bootcamps**
+* Make names tags
+* Install/download course requirement
 <PRE>
 Data can be accessed by cloning https://github.com/swcarpentry/boot-camps and switching to the 2013-07-oslo branch:
 git clone git@github.com:swcarpentry/boot-camps.git
