@@ -1,6 +1,3 @@
-[weeks](https://github.com/yvancouver/Workflow/wiki/Weeks)
-***
-
 [week 25](https://github.com/yvancouver/Workflow/wiki/week-25)
 * **<del>Fill the Utviklingssamtale summary**
 * Enter the samples details into the HTS database
@@ -27,5 +24,6 @@ git checkout -b 2013-07-oslo origin/2013-07-oslo
 
 Shell input files are in boot-camps-2013-07-oslo/shell/data
 IPython notebook datafile is boot-camps/R/Duke/data/gapminderDataFiveYear.txt
+
 <PRE />
 
