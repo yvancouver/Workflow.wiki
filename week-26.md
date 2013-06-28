@@ -1,7 +1,8 @@
-* <stikre />Fill the Utviklingssamtale summary
+* **<del>Fill the Utviklingssamtale summary**
 * Enter the samples details into the HTS database
 * Finish the fingerprinting scripts.
-* Order access for the bioinformaticians hospital computer 
+* **<del>Order access for the bioinformaticians hospital computer** 
 
 **New**
-Prepare for bootcamps next week.
+* Prepare for bootcamps next week.
+* Make the Encephalopathy list for Lars.
