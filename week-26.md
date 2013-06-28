@@ -1,3 +1,4 @@
+[weeks](https://github.com/yvancouver/Workflow/wiki/Weeks)
 [week 25](https://github.com/yvancouver/Workflow/wiki/week-25)
 * **<del>Fill the Utviklingssamtale summary**
 * Enter the samples details into the HTS database
