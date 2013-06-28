@@ -13,8 +13,8 @@
 
 [week 27](https://github.com/yvancouver/Workflow/wiki/week-27)
 
-# **Comments**
-## **Bootcamps**
+## Comments
+### Bootcamps
 * Make names tags
 * Install/download course requirement
 <PRE>
