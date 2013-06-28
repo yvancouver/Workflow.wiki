@@ -14,3 +14,15 @@
 [week 27](https://github.com/yvancouver/Workflow/wiki/week-27)
 
 **Comments**
+* Bootcamps
+** Make names tags
+** Install/download course requirement
+
+`Data can be accessed by cloning https://github.com/swcarpentry/boot-camps and switching to the 2013-07-oslo branch:
+
+git clone git@github.com:swcarpentry/boot-camps.git
+cd boot-camps
+git checkout -b 2013-07-oslo origin/2013-07-oslo
+
+Shell input files are in boot-camps-2013-07-oslo/shell/data
+IPython notebook datafile is boot-camps/R/Duke/data/gapminderDataFiveYear.txt`
