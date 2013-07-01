@@ -1,4 +1,3 @@
-
 ***
 
 | [week 25](https://github.com/yvancouver/Workflow/wiki/week-25) |   | [weeks](https://github.com/yvancouver/Workflow/wiki/Weeks) |   | [next week](https://github.com/yvancouver/Workflow/wiki/week-27) |
