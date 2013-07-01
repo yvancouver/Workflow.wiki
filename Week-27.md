@@ -6,8 +6,8 @@
 ***
 From last week
 
-* Import csv into access2007
-* fingerprinting scripts
-* Lars Ciliopathy gene list
+* Import csv into access2007 (started week 26)
+* fingerprinting scripts (started week 26)
+* Lars Ciliopathy gene list (started week 26)
 
 
