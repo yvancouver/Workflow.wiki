@@ -1,6 +1,5 @@
 3 July 2013
-
-Oslo bootcamp
+[Oslo Bootcamp](https://github.com/yvancouver/Workflow/wiki/Oslo_Bootcamp)
 
 This Pad URL is http://board.net/p/oslo-bootcamp or
 To prepare your laptop:
