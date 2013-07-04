@@ -22,7 +22,8 @@ Spent Tuesday and wednesday helping Lex and Karen at the [oslo bootcamp](http://
 
 
 * **Hosiptal**
-Fix and show Tove how to start stop network card on a mac. Add automount commmand so Odin and Tor and RunScratch will be on the mac desttop
+
+Fix and show Tove how to start stop network card on a mac. Add automount commmand so Odin and Tor and RunScratch will be on the mac desktop
 
 
 * **trois**
