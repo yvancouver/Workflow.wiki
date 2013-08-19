@@ -5,27 +5,3 @@
 
 ***
 ### Holidays 
-
-* **<del>sh**
-* sfgh
-* sdfhg
-* **<del>djh** 
-
-
-**New**
-* really
-* New
-
-***
-
-## Comments
-
-* **Un**
-
-
-
-* **deux**
-
-
-
-* **trois**
