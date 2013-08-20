@@ -1,32 +1,41 @@
 ***
 
-| [week 33](https://github.com/yvancouver/Workflow/wiki/week-33) |   | [weeks](https://github.com/yvancouver/Workflow/wiki/Weeks) |   | [next week](https://github.com/yvancouver/Workflow/wiki/week-35) |
+| [previous week](https://github.com/yvancouver/Workflow/wiki/week-X) |   | [weeks](https://github.com/yvancouver/Workflow/wiki/Weeks) |   | [next week](https://github.com/yvancouver/Workflow/wiki/week-Y) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 ***
-### Week 34
+https://github.com/yvancouver/Workflow/issues
 
-* **<del>sh**
-* sfgh
-* sdfhg
-* **<del>djh** 
+***
+### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-X)
+
+* Finish the fingerprinting scripts (started week 26)
+* Enter the samples details into the HTS database (started week 26)
+* Import csv into access2007 (started week 26) 
 
 
 **New**
-* really
-* New
+* Get up to date with the diagnostic analysis state (new analysis)
+* Check BRCA1/2/ coverage on the addison's samples.
 
 ***
 
 ## Comments
 
-* **Un**
+* **19 Aug.**
 
+Move the desk around, need to do some cleaning in order to squeeze in the new spot.
 
+Meetings
 
-* **deux**
+* **20 Aug**
 
+Start the get a clean version of the fingerprinting scripst
 
+* **21 Aug**
 
-* **trois**
+* **23 Aug**
 
+* **24 Aug**
+
+* **25 Aug**
