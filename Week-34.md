@@ -24,13 +24,13 @@ https://github.com/yvancouver/Workflow/issues
 
 * **19 Aug.**
 
-Move the desk around, need to do some cleaning in order to squeeze in the new spot.
+* * Move the desk around, need to do some cleaning in order to squeeze in the new spot.
 
-Meetings
+* * Meetings
 
 * **20 Aug**
 
-Start the get a clean version of the fingerprinting scripst
+* * Start the get a clean version of the fingerprinting scripts
 
 * **21 Aug**
 
