@@ -6,26 +6,5 @@
 ***
 ### Week 
 
-* **<del>sh**
-* sfgh
-* sdfhg
-* **<del>djh** 
+Don't remember
 
-
-**New**
-* really
-* New
-
-***
-
-## Comments
-
-* **Un**
-
-
-
-* **deux**
-
-
-
-* **trois**
