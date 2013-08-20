@@ -4,28 +4,6 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 ***
-### Week 
+### Week  (15 - 21 Jul)
 
-* **<del>sh**
-* sfgh
-* sdfhg
-* **<del>djh** 
-
-
-**New**
-* really
-* New
-
-***
-
-## Comments
-
-* **Un**
-
-
-
-* **deux**
-
-
-
-* **trois**
+Don't remember
