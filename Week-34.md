@@ -34,8 +34,9 @@ https://github.com/yvancouver/Workflow/issues
 
 * **21 Aug**
 
+* **22 Aug**
+* *  Meeting with the bioinfo team, getting the tasks distributed
+
 * **23 Aug**
 
 * **24 Aug**
-
-* **25 Aug**
