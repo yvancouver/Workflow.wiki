@@ -45,4 +45,7 @@ https://github.com/yvancouver/Workflow/issues
 
    fingerprinting scripts
 
+    Decide to create one firefox profiles per task, like fingerprinting, HTS db, usw...
+
+
 * **30 Aug**
