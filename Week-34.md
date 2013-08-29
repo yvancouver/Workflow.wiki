@@ -1,6 +1,6 @@
 ***
 
-| [previous week](https://github.com/yvancouver/Workflow/wiki/week-X) |   | [weeks](https://github.com/yvancouver/Workflow/wiki/Weeks) |   | [next week](https://github.com/yvancouver/Workflow/wiki/week-Y) |
+| [previous week](https://github.com/yvancouver/Workflow/wiki/week-X) |   | [weeks](https://github.com/yvancouver/Workflow/wiki/Weeks) |   | [next week](https://github.com/yvancouver/Workflow/wiki/week-35) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 ***
