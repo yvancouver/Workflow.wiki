@@ -7,7 +7,7 @@
 https://github.com/yvancouver/Workflow/issues
 
 ***
-### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-X)
+### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-33)
 
 * Finish the fingerprinting scripts (started week 26)
 * Enter the samples details into the HTS database (started week 26)
