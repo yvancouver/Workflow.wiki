@@ -19,7 +19,7 @@ https://github.com/yvancouver/Workflow/issues
 **New**
 * Analysis of Project_Diag-excap15-2013-06-07
 
-### Week 35 
+### Week 35 (26 Aug. - 1. Sep.)
 
 ***
 
