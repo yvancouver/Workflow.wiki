@@ -24,9 +24,19 @@ https://github.com/yvancouver/Workflow/issues
 ## Comments
 
 * **2 Sept**
+
+    * Meetings
 * **3 Sept**
+
+    *Some stuff ....
 * **4 Sept**
+
+    *I don;t remember
 * **5 Sept**
 
     * Move back to nvAlt for tweaking note
+    * Finished the Project_Diag-excap15-2013-06-07 analysis
 * **6 Sept**
+
+    * Finish the fingerprinting
+    * Ask Ying about correction for the analysis.

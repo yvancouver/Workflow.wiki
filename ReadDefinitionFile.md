@@ -15,11 +15,13 @@ read_definition_file()
             C___9603883_1_  : ['A/C', '11', '8486310', 'C', 'A', 'A=0.424/926', 'rs1446464']
             C___1821700_10  : ['C/T', '10', '124457906', 'C', 'T', 'T=0.431/942', 'rs2901343']
 
+###
+
 GetCoordinatesBySnpsTest()
 
         take a definition_dict and a particular assay id 
-        return the chromosome and postion of a particular test id
+        return the chromosome and position of a particular test id as a list
 
 GetCoordinatesByRs
 
-        take
+        take a definition_dict 
