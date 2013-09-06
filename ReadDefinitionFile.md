@@ -24,4 +24,5 @@ GetCoordinatesBySnpsTest()
 
 GetCoordinatesByRs
 
-        take a definition_dict 
+        take a definition_dict and a rs number as string
+        return the chromosome and position

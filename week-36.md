@@ -38,5 +38,5 @@ https://github.com/yvancouver/Workflow/issues
     * Finished the Project_Diag-excap15-2013-06-07 analysis
 * **6 Sept**
 
-    * Finish the fingerprinting
+    * Finish the [[fingerprinting]]
     * Ask Ying about correction for the analysis.
