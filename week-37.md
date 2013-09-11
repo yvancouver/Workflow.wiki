@@ -30,9 +30,10 @@ https://github.com/yvancouver/Workflow/issues
 * **9 Sept.**
 
 > Rerun the analysis script
->> **Finished!!** Ying needs to check the annovar annotations. 
 
-> finishing comments on fingerprinting
+> **Finished!!** Ying needs to check the annovar annotations. 
+
+>> finishing comments on fingerprinting
 
 
 * **10 Sept.**
@@ -40,3 +41,9 @@ https://github.com/yvancouver/Workflow/issues
 
 * **11 Sept.**
 > finishing comments on fingerprinting
+
+> > automatise git status
+
+* **12 Sept.**
+
+* **13 Sept.**
