@@ -45,5 +45,6 @@ https://github.com/yvancouver/Workflow/issues
 > > automatise git status
 
 * **12 Sept.**
+> still struggling...
 
 * **13 Sept.**
