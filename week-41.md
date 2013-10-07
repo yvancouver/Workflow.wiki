@@ -23,9 +23,12 @@ https://github.com/yvancouver/Workflow/issues
 
 ## Comments
 
-* **Un**
+* **7 October**
+First need to pass the path to the Hts fingerprinting file
 
+    secondly the path the the TaqMan file, Need to pay extra attention to the file naming, seems that the SOP is not followed here!!!!!
 
+    Once the path are known compare the string but how????
 
 * **deux**
 
