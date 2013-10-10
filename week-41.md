@@ -30,8 +30,9 @@ First need to pass the path to the Hts fingerprinting file
 
     Once the path are known compare the string but how????
 
-* **deux**
-
+* **8 Ocotober**
+Need to change the [[snpQCreader.py]] the sample name are not sample 1 sample 2 but have real samle name like D11-XXXX!!!
+It should be the second tab on the line.
 
 
 * **trois**
