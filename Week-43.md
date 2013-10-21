@@ -6,12 +6,13 @@
 ***
 https://github.com/yvancouver/Workflow/issues
 
+https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=updated&state=open
+
 ***
 ### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-42) 
 
 * ****
-* 
-* 
+
 
 **New**
 * Finishing the fingerprinting report format
