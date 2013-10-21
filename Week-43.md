@@ -7,28 +7,24 @@
 https://github.com/yvancouver/Workflow/issues
 
 ***
-### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-X) 
+### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-42) 
 
-* **<del>sh**
-* sfgh
-* sdfhg
-* **<del>djh** 
-
+* ****
+* 
+* 
 
 **New**
-* really
-* New
-
+* Finishing the fingerprinting report format
 ***
 
 ## Comments
 
-* **Un**
+* **21 Oct.**
+
+Finishing the format of the fingerprinting report see issue 69
+
+* **22 Oct.**
 
 
 
-* **deux**
-
-
-
-* **trois**
+* **23 Oct.**
