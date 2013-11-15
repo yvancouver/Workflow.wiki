@@ -10,11 +10,6 @@ https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=up
 ***
 ### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-45) 
 
-* **<del>sh**
-* sfgh
-* sdfhg
-* **<del>djh** 
-
 
 **New**
 * really
@@ -46,3 +41,9 @@ https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=up
 * **13 Nov 2013**
 
     Testing [[coverage by Tony]]
+
+* **14 Nov 2013**
+
+    Finishing [[coverage by Tony]]
+    And writing wiki page
+
