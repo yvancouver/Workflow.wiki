@@ -28,6 +28,7 @@ https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=up
 
     * Update Software on laptop and desktop
     * Check fingerprinting on last samples
+    * [[installation fingerprinting on odin]]
     * ?
 
 
