@@ -24,3 +24,5 @@ Should it be run from
  * the results folder
  
  As the variant calling pipeline is called on local machine in the samples folder,the most logical decision would be running to run the scripts from the sample folder. **BUT** as one don't know in which files the TaqMan result are stored a more generic running place should be chosen 
+ 
+ [[a new note]]
