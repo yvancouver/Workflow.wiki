@@ -12,13 +12,12 @@ https://github.com/yvancouver/Workflow/issues
 My issues
 
 https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=updated&state=open
+
 ***
+
 ### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-3-14) 
 
-* **<del>sh**
-* sfgh
-* sdfhg
-* **<del>djh** 
+
 
 
 **New**
@@ -42,6 +41,8 @@ https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=up
 
 * **22 Jan. 2014**
 
+	* check mapping for the first four samples.
+	* start the four next.
 
 * **23 Jan. 2014**
 
