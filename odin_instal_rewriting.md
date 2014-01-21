@@ -54,7 +54,52 @@ how to pass correctly the options to the next script
 	ImportError: cannot import name values
 	
 
-I need use smaller steps to make this happen, first steps comment out all except the call
+**I need use smaller steps to make this happen, first steps comment out all except the call**
 
  `import SnpsHts`
  
+	> python MergeResults.py -vcf snpFingerPrintingTest.vcf -defi snpQC.V1.tab
+	Traceback (most recent call last):
+  	File "MergeResults.py", line 29, in <module>
+    	import SnpsHts
+  	File "SnpsHts.py", line 23, in <module>
+    	import ReadDefinitionFile
+  	File "ReadDefinitionFile.py", line 67, in <module>
+    	definition_dict = read_definition_file(definition_file)
+	NameError: name 'definition_file' is not defined
+	
+**Ok now the definition file is passed via the option from MergeResults script.
+Still need to correct for the proper directory result lookout.**
+
+	> python MergeResults.py -vcf snpFingerPrintingTest.vcf -defi snpQC.V1.tab
+	snpQC.V1.tab
+	Target //070_QC/
+	target exists
+	13000217701
+	location /Volumes/data1.odin/001_exome//diagnosticSamples/TaqManSNP-ID
+	Could not find the TaqMan results for Sample_Diag-excap17-13000217701-KIT-AI50Mbv5
+
+**Done! Now I need to read the Taqmann file**
+
+	> python MergeResults.py -vcf SsnpFingerPrintingTest.vcf -defi snpQC.V1.tab
+	/Users/yvans/Home/workspace/amg/fingerprinting/testData/snpQC.V1.tab
+	QC_target exists
+	13000217701
+	location /Users/yvans/Odin/data1/001_exome/diagnosticSamples/TaqManSNP-ID
+
+Uncomment in MergeResults
+
+	> python MergeResults.py -vcf snpFingerPrintingTest.vcf -defi snpQC.V1.tab
+	Traceback (most recent call last):
+	  File "MergeResults.py", line 29, in <module>
+	    import SnpsHts
+	  File "SnpsHts.py", line 23, in <module>
+	    import ReadDefinitionFile
+	  File "ReadDefinitionFile.py", line 11, in <module>
+	    from MergeResults import args
+	  File "MergeResults.py", line 33, in <module>
+	    import snpQCreader
+	  File "snpQCreader.py", line 18, in <module>
+	    from ReadDefinitionFile import GetCoordinatesByRs
+	ImportError: cannot import name GetCoordinatesByRs
+

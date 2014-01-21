@@ -1,0 +1,44 @@
+***
+
+| [previous week](https://github.com/yvancouver/Workflow/wiki/week-3-14) |   | [weeks](https://github.com/yvancouver/Workflow/wiki/Weeks) |   | [next week](https://github.com/yvancouver/Workflow/wiki/week-5-14) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+
+***
+https://github.com/yvancouver/Workflow/issues
+My issues
+https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=updated&state=open
+***
+### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-3-14) 
+
+* **<del>sh**
+* sfgh
+* sdfhg
+* **<del>djh** 
+
+
+**New**
+
+* Start doing analysis on excap19
+* Should adapt the fingerprinting test script to the new file format
+
+ 		Sample_Diag-excap19-SampleID-GenePackage-KIT
+
+***
+
+## Comments
+
+* **20 Jan. 2014**
+
+	* Meeting day at Beate.
+
+* **21 Jan. 2014**
+
+	* Copied excap19 on condor and start mapping for the first four samples.
+
+* **22 Jan. 2014**
+
+
+* **23 Jan. 2014**
+
+
+* **24 Jan. 2014**
