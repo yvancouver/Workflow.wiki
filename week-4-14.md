@@ -45,6 +45,10 @@ https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=up
 	* start the four next.
 
 * **23 Jan. 2014**
-
+	* Start redo analysis with new GATK on PCD samples
+	* load the four last on condor
 
 * **24 Jan. 2014**
+	* Start new analysis with the last 12 samples?
+	* check the condor jobs
+	
