@@ -1,6 +1,5 @@
-
-| Janvier| Februar| March | April | Mai | June |
-| -------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Janvier| Februar| March | April | Mai | June | July |
+| -------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [1](https://github.com/yvancouver/Workflow/wiki/week-1-14)| 6 | 10  | 14 | 18 | 23 |
 | [2](https://github.com/yvancouver/Workflow/wiki/week-2-14) | 7 | 11 | 15 | 19 | 24 |
 | [3](https://github.com/yvancouver/Workflow/wiki/week-3-14) | 8 | 12 | 16 | 20 | 25 |
