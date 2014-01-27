@@ -4,9 +4,13 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 ***
-https://github.com/yvancouver/Workflow/issues
-My issues
-https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=updated&state=open
+
+  
+[Issues](https://github.com/yvancouver/Workflow/issues)
+
+
+[My issues](https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=updated&state=open)
+
 ***
 ### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-X) 
 
@@ -16,7 +20,8 @@ https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=up
 * **<del>djh** 
 
 
-**New**
+**NEW**
+
 * really
 * New
 

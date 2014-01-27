@@ -51,4 +51,6 @@ https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=up
 * **24 Jan. 2014**
 	* Start new analysis with the last 12 samples?
 	* check the condor jobs
+	* Redo the fingerprinting test on the new pipeline (gatkUG281)
+	** Watch not to overwrite the old report.. **
 	
