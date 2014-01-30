@@ -39,7 +39,9 @@
 
 
 * **29 Jan. 2014**
-
+	* ?
 * **30 Jan. 2014**
-
+	* [Import project into eclipse/pydev](https://github.com/yvancouver/Workflow/wiki/Import-project-into-eclipse-pydev)
+	* ?
+	
 * **31 Jan. 2014**
