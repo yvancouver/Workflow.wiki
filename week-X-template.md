@@ -1,6 +1,6 @@
 ***
 
-| [previous week](https://github.com/yvancouver/Workflow/wiki/week-X) |   | [weeks](https://github.com/yvancouver/Workflow/wiki/Weeks) |   | [next week](https://github.com/yvancouver/Workflow/wiki/week-Y) |
+| [previous week](https://github.com/yvancouver/Workflow/wiki/week-X-2014) |   | [weeks](https://github.com/yvancouver/Workflow/wiki/Weeks) |   | [next week](https://github.com/yvancouver/Workflow/wiki/week-Y-2014) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 ***
@@ -12,7 +12,7 @@
 [My issues](https://github.com/genevar/amg/issues/assigned/yvancouver?direction=desc&sort=updated&state=open)
 
 ***
-### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-X) 
+### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-X-2014) 
 
 * **<del>sh**
 * sfgh

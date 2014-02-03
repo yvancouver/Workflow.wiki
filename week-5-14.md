@@ -35,7 +35,7 @@
 * **28 Jan. 2014**
 
 	* Change/add new criteria in the fingerprinting
-		* If a duplicate is missing use the only one preent
+		* If a duplicate is missing use the only one present
 
 
 * **29 Jan. 2014**
