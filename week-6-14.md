@@ -33,6 +33,6 @@
 
 * **04.02.2014**
 
-
+	* [Rewrite fingerprinting script](https://github.com/yvancouver/Workflow/wiki/Rewrite-fingerprinting-script)
 
 * **05.02.2014**
