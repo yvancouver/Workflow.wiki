@@ -27,4 +27,7 @@ the first script MergeResults get an sampleID and the current directory.
 		
 2) first script calls variantCallingPipeline.pl
 
+	This is completely outdated!
+	
+	Need to rewrite this article
 	
