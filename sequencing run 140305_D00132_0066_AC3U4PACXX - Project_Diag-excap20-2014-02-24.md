@@ -32,12 +32,14 @@ sequencing run 140305_D00132_0066_AC3U4PACXX - Project_Diag-excap20-2014-02-24
 
     
      `root@tor:/condor_sh/projects #chmod -R 777 Project_Diag-excap20-2014-02-24/`
+     
      `root@tor:/condor_sh/projects #chown -R SBSUser:SBSUser Project_Diag-excap20-2014-02-24/`
     
     * log out
 * ***Run the generateCMD script***
 
     * perl /Volumes/data.odin/diagnosticBundle/script/amg/variantcalling/pipeline/pipeline_current/generateCMDmappingCondor.pl
+
 
     `After all the files have been transferred, Input the project name, in this case - Project_excap`
     
@@ -57,7 +59,7 @@ sequencing run 140305_D00132_0066_AC3U4PACXX - Project_Diag-excap20-2014-02-24
     
     `Now you can go into tor and run each commandMapping.bash file`
     
-    *[[condor job 20-2014-02-24]]
+    * [[condor job 20-2014-02-24]]
 
 * ***Check if everything went alright***
     * 
