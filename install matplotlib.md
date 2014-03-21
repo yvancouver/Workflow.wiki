@@ -33,3 +33,10 @@ python setup.py install                                              DONE
 
 Test :
     python examples/pylab_examples/simple_plot.py --verbose-debug      !WORKS!!
+    
+In case of non working animation set blit=False as indicated here
+ust set
+`blit=False` 
+when animation.FuncAnimation() is called and it will work.
+For instance (from double_pendulum_animated):
+`ani = animation.FuncAnimation(fig, animate, np.arange(1, len(y)), interval=25, blit=False, init_func=init)`
