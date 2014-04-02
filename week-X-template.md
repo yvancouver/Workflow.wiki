@@ -14,15 +14,15 @@
 ***
 ### [From Last Week](https://github.com/yvancouver/Workflow/wiki/week-X-2014) 
 
-* **<del>sh**
-* sfgh
-* sdfhg
-* **<del>djh** 
+* **<del>A**
+* B
+* C
+* **<del>D** 
 
 
 **NEW**
 
-* really
+* Really
 * New
 
 ***
