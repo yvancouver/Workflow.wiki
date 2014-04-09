@@ -12,20 +12,17 @@ sequencing run 140305_D00132_0066_AC3U4PACXX - Project_Diag-excap22-2014-03-24
 
 * Copy file to condor
 
-    *  pcus572:Project_Diag-excap20-2014-02-24 yvans$ rsync -rRuaP /Volumes/runScratch/140305_D00132_0066_AC3U4PACXX/Unaligned_lane245678/140305_D00132.A.Project_Diag-excap20-2014-02-24/ /condor_sh/projects/Project_Diag-excap20-2014-02-24/
+    *  rsync -avz Sample_Diag-excap22-1400015* /condor_sh/projects/Project_Diag-excap22-2014-03-24/
     
-        Don't put full path in rsync it will just recreate the file system
-
-    * mv the Sample back to Project_Diag-excap20-2014-02-24
 
 * ***Change ownership***  
 
     * **log into tor**
 
     
-     `root@tor:/condor_sh/projects #chmod -R 777 Project_Diag-excap20-2014-02-24/`
+     `root@tor:/condor_sh/projects #chmod -R 777 Project_Diag-excap22-2014-03-24/`
      
-     `root@tor:/condor_sh/projects #chown -R SBSUser:SBSUser Project_Diag-excap20-2014-02-24/`
+     `root@tor:/condor_sh/projects #chown -R SBSUser:SBSUser Project_Diag-excap22-2014-03-24/`
     
     * log out
 
@@ -36,29 +33,30 @@ sequencing run 140305_D00132_0066_AC3U4PACXX - Project_Diag-excap22-2014-03-24
 
     `After all the files have been transferred, Input the project name, in this case - Project_excap`
     
-    `Project_Diag-excap20-2014-02-24`
+    `Project_Diag-excap22-2014-03-24`
     
-    `Working on sample Sample_Diag-excap20-13001130200-EE-KIT-Av5 --- Done!`
+    `Working on sample Sample_Diag-excap22-14000152900-HSPogHA-KIT-Av5 --- Can not find /HSPogHA_OUS_medGen_v01_b37 for genePanel`
     
-    `Working on sample Sample_Diag-excap20-13001139400-EE-KIT-Av5 --- Done!`
+    `Done!`
     
-    `Working on sample Sample_Diag-excap20-13001157000-PCD-KIT-Av5 --- Done!`
+    `Working on sample Sample_Diag-excap22-14000153000-HSPogHA-KIT-Av5 --- Can not find /HSPogHA_OUS_medGen_v01_b37 for genePanel`
     
-    `Working on sample Sample_Diag-excap20-13001157200-EE-KIT-Av5 --- Done!`
+    `Done!`
+   
+    `Working on sample Sample_Diag-excap22-14000153500-HSPogHA-KIT-Av5 --- Can not find /HSPogHA_OUS_medGen_v01_b37 for genePanel`
     
-    `Working on sample Sample_Diag-excap20-13001172200-Bindevev-KIT-Av5 --- Done!`
-    
-    `Working on sample Sample_Diag-excap20-13001173300-EE-KIT-Av5 --- Done!`
+    `Done!`
     
     `Now you can go into tor and run each commandMapping.bash file`
     
-    * [[condor job 20-2014-02-24]]
+###!!!!Sending email about the genepanel HSPogHA!!!!
+
+    
+    * [[condor job 08-04-2014]]
 
 * ***Check if everything went alright***
-    * 24/03/2014 seems ok at least size wise
+    * Something seems to went bad! Next time save job number to track them down….
  
 * ***Start variantcalling pipeline***
 
-    * Split the group.conf in two: group-1.conf and group-2.conf on /projects/
-    * Make a folder Project_Diag-excap20-2014-02-24
-    * perl variantcalling/pipeline/pipeline_current/.pl group-1.conf
+    * ?
