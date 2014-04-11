@@ -3,13 +3,13 @@ sequencing run 140305_D00132_0066_AC3U4PACXX - Project_Diag-excap20-2014-02-24
 | file | reps. | mail form Arvind | condor moved | condor started | condor finished | Variant calling Started | Variant calling Finished | Snp test | Delivery |
 | :-----------------------------------------------: | :---------------------------: | :-----: | :--------: | :------: | :------: | :------: | :------: | :------: | :------: |:------: |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| Sample_Diag-excap20-13001130200-EE-KIT-Av5 |  yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 24.3.2014 @ 10:45 | 24.3.2014 @22h00 | pass | GOOD 26.3.2014 |
-| Sample_Diag-excap20-13001139400-EE-KIT-Av5 |  yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 25.3.2014 @ 22h00 | 25.3.2014 @ 8h30 | pass | GOOD 26.3.2014 |
-| Sample_Diag-excap20-13001157000-PCD-KIT-Av5 | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 25.3.2014 @ 8h40 | 25.03.2014 @ 18H10 | pass | GOOD 01.3.2014 |
-| Sample_Diag-excap20-13001157200-EE-KIT-Av5 | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 24.3.2014 @ 11:00| 24.3.2014 @ 22h30 | pass | GOOD 26.3.2014 |
-| Sample_Diag-excap20-13001172200-Bindevev-KIT-Av5 | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 24.3.2014 @ 23h40 | 25.3.2014 @ 9h15 | pass | GOOD 26.3.2014 |
-| Sample_Diag-excap20-13001173300-EE-KIT-Av5 | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 24.3.2014 @ 22h30 | ERRORS | Not Done | RERUN |
-| Sample_Diag-excap20-13001173300-EE-KIT-Av5 RERUN | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 25.3.2014 @ 11H00 | 25.3.2014 @ 21H15 | pass | GOOD 26.3.2014 |
+| Sample_Diag-excap20-13001130200-EE-KIT-Av5 |  yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 24.3.2014 @ 10:45 | 24.3.2014 @22:00 | pass | GOOD 26.3.2014 |
+| Sample_Diag-excap20-13001139400-EE-KIT-Av5 |  yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 25.3.2014 @ 22:00 | 25.3.2014 @ 8:30 | pass | GOOD 26.3.2014 |
+| Sample_Diag-excap20-13001157000-PCD-KIT-Av5 | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 25.3.2014 @ 8:40 | 25.03.2014 @ 18:10 | pass | GOOD 01.3.2014 |
+| Sample_Diag-excap20-13001157200-EE-KIT-Av5 | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 24.3.2014 @ 11:00| 24.3.2014 @ 22:30 | pass | GOOD 26.3.2014 |
+| Sample_Diag-excap20-13001172200-Bindevev-KIT-Av5 | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 24.3.2014 @ 23:40 | 25.3.2014 @ 09:15 | pass | GOOD 26.3.2014 |
+| Sample_Diag-excap20-13001173300-EE-KIT-Av5 | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 24.3.2014 @ 22:30 | ERRORS | Not Done | RERUN |
+| Sample_Diag-excap20-13001173300-EE-KIT-Av5 RERUN | yvan | 19.3.14 | 21.3.14 | 21.3.14 | 24.3.14 | 25.3.2014 @ 11:00 | 25.3.2014 @ 21:15 | pass | GOOD 26.3.2014 |
 
 **Procedure**
 
