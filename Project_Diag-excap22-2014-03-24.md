@@ -3,9 +3,9 @@ sequencing run 140305_D00132_0066_AC3U4PACXX - Project_Diag-excap22-2014-03-24
 | file | reps. | mail form Arvind | condor moved | condor started | condor finished | Variant calling Started | Variant calling Finished | Snp test | Delivery |
 | :-----------------------------------------------: | :---------------------------: | :-----: | :--------: | :------: | :------: | :------: | :------: | :------: | :------: |:------: |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| 1 |  Sample_Diag-excap22-14000152900-HSPogHA-KIT-Av5 | 07.04.14 | 07.04.14 | 08.04.14 | 10.04.14 | 10.04.14 @ 09:10 | 10.04.14 @ 21:45 | pass / 2 Taq undeter. | ? |
-| 2 |  Sample_Diag-excap22-14000153000-HSPogHA-KIT-Av5 | 07.04.14 | 07.04.14 | 08.04.14 | 10.04.14 | 10.04.14 @ 21:45 | 11.04.14 @ 11:15 | pass / 3 Taq undeter. | ? |
-| 3 |  Sample_Diag-excap22-14000153500-HSPogHA-KIT-Av5 | 07.04.14 | 07.04.14 | 08.04.14 | 09.04.14 | 11.04.14 @ 11:15 | ? | ? | ? |
+| 1 |  Sample_Diag-excap22-14000152900-HSPogHA-KIT-Av5 | 07.04.2014 | 07.04.2014 | 08.04.2014 | 10.04.2014 | 10.04.2014 @ 09:10 | 10.04.2014 @ 21:45 | pass / 2 Taq undeter. | 14.04.2014 |
+| 2 |  Sample_Diag-excap22-14000153000-HSPogHA-KIT-Av5 | 07.04.2014 | 07.04.2014 | 08.04.2014 | 10.04.2014 | 10.04.2014 @ 21:45 | 11.04.2014 @ 11:15 | pass / 3 Taq undeter. | 14.04.2014 |
+| 3 |  Sample_Diag-excap22-14000153500-HSPogHA-KIT-Av5 | 07.04.2014 | 07.04.2014 | 08.04.2014 | 09.04.2014 | 11.04.2014 @ 11:15 | 11.04.2014 @ ? | pass / 2 underter. | 14.04.2014 |
 
 
 **Procedure**
@@ -132,4 +132,7 @@ Good Luck!</PRE>
     * pcus572:Project_Diag-excap22-2014-03-24 yvans$ perl /Volumes/data.odin/diagnosticBundle/script/amg/variantcalling/pipeline/pipeline_current/runGroupPipeline.pl /condor_sh/projects/Project_Diag-excap22-2014-03-24/group.conf
     * Morning 11 Apr 2014 condor was taking all memory had to kill it
     * samtofastq also took a fair bit of cpu …
-    * Errors form coverage scripts…. Accroding to Ying some coverage files wehre missing. NEED TO RERUN the pipeline when averything is fiinshed
+    * Errors form coverage scripts…. Accroding to Ying some coverage files wehre missing. NEED TO RERUN the pipeline when averything is finished
+    * variant pipeline code was faulty, Ying rerun it after she merge the pull request from Tony. 
+    * Results delivered the 14.04.2014
+    
