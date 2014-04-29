@@ -40,3 +40,7 @@ ust set
 when animation.FuncAnimation() is called and it will work.
 For instance (from double_pendulum_animated):
 `ani = animation.FuncAnimation(fig, animate, np.arange(1, len(y)), interval=25, blit=False, init_func=init)`
+
+[[29Mai2014]]
+
+Restarted with [this](https://wiki.uib.no/gfi/index.php/Python_Install_libraries)
