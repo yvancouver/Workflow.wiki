@@ -15,3 +15,4 @@
 * Ying made the condor mapping
 * I did the rest see the logs
 * Something went wrong….
+* I started the fingerprinting outside the pipeline, the postprocessing script check if the fingerpriting results are in 060, which they wern't, because of the running outside the pipeline, copy the reuslts into 060 and rerun postprocess
