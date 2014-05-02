@@ -3,3 +3,5 @@ Notes & Settings
 *.txt
 
 *ipynb
+
+.gitignore
