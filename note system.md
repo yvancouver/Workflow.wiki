@@ -71,5 +71,5 @@ Seems to work just need to find out which files I have to exclude.
 | combination | appears in NvAlt | appears in Git | sync with other machines | comments | 
 | :-----: | :-----: | :----------: | :-----: | :-----: |
 | \#Notes & Settings   \#*.txt | Yes | Yes | yes | but do I really need to sync the .txt file? |
-| Notes & Settings \#*.txt | No and Yes | No and Yes  | ? | | 
+| Notes & Settings \#*.txt | No and Yes | No and Yes  | ? | .txt need to be ignored otherwise it will modified and kept alive by git…. | 
 | Notes & Settings | ? | ? | ? | |
