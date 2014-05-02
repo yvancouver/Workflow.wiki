@@ -66,3 +66,10 @@ Check in console if the script is called every 5 minutes , seems to work di not 
 
 Do I need to put the .txt in gitignore. I did because it will be sync with the repo (YOU HAVE NEW FILES TO SYNC.txt) 
 
+Seems to work just need to find out which files I have to exclude.
+
+| combination | appears in NvAlt | appears in Git | sync with other machines |
+| :-----: | :-----: | :-----: | :-----: |
+| .txt and Notes & Settings | Yes | Yes | ? |
+| #.txt | No | No | ? |
+| Notes & Settings | ? | ? | ? |
