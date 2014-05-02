@@ -60,4 +60,9 @@ I needed to change the .gitignore file , comment out *.txt and Notes & Settings.
 
 Also change the &amp;gt; with >  
 
-Now need to have cron like system. Create the .plist file
+Now need to have cron like system. Create the .plist file with this change , had to adjust link to the script.
+
+Check in console if the script is called every 5 minutes , seems to work di not get any error message and the 
+
+Do I need to put the .txt in gitignore. I did because it will be sync with the repo (YOU HAVE NEW FILES TO SYNC.txt) 
+
