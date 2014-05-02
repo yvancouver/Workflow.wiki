@@ -52,8 +52,12 @@ then
     rm "$STAT_FILE"
   fi
 else
-  echo "$GIT_STATUS" &gt; "$STAT_FILE"
+  echo "$GIT_STATUS" > "$STAT_FILE"
 fi
 </PRE>
 
-I needed to change the .gitignore file , comment out *.txt and Notes & Settings. Furthermore the default file in nVAllGit was txt instead of md. Change that too
+I needed to change the .gitignore file , comment out *.txt and Notes & Settings. Furthermore the default file in nVAllGit was txt instead of md. Change that too.
+
+Also change the &amp;gt; with >  
+
+Now need to have cron like system. Create the .plist file
