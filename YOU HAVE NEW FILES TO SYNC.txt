@@ -6,8 +6,4 @@
 #	modified:   .gitignore
 #	modified:   note system.md
 #
-# Untracked files:
-#   (use "git add <file>..." to include in what will be committed)
-#
-#	YOU HAVE NEW FILES TO SYNC.txt
 no changes added to commit (use "git add" and/or "git commit -a")

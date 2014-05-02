@@ -70,6 +70,6 @@ Seems to work just need to find out which files I have to exclude.
 
 | combination | appears in NvAlt | appears in Git | sync with other machines |
 | :-----: | :-----: | :-----: | :-----: |
-| \#Notes & Settings \# *.txt | Yes | Yes | ? |
+| \#Notes & Settings  \#*.txt | Yes | Yes | yes |
 | #.txt | No | No | ? |
 | Notes & Settings | ? | ? | ? |
