@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>nv_sync</string>
+  <key>UserName</key>
+  <string>yvans</string>
+  <key>Program</key>
+  <string>/Users/yvans/Home/bin/NotGit.sh</string>
+  <key>StartInterval</key>
+  <integer>300</integer>
+  <key>Debug</key>
+  <true/>
+  <key>AbandonProcessGroup</key>
+  <true/>
+</dict>
+</plist>
