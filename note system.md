@@ -68,8 +68,8 @@ Do I need to put the .txt in gitignore. I did because it will be sync with the r
 
 Seems to work just need to find out which files I have to exclude.
 
-| combination | appears in NvAlt | appears in Git | sync with other machines |
-| :-----: | :-----: | :-----: | :-----: |
-| \#Notes & Settings  \#*.txt | Yes | Yes | yes |
-| #.txt | No | No | ? |
-| Notes & Settings | ? | ? | ? |
+| combination | appears in NvAlt | appears in Git | sync with other machines | comments | 
+| :-----: | :-----: | :-----: | :-----: | :-----: |
+| \#Notes & Settings  \#*.txt | Yes | Yes | yes | but do I really need to sync the .txt file? |
+| #.txt | No | No | ? | | 
+| Notes & Settings | ? | ? | ? | |
