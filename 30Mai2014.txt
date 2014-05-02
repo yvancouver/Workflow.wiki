@@ -1,0 +1,6 @@
+* Get the IP address for Tony [issue 130](https://github.com/genevar/amg/issues/130).
+    * only Beate and Lars are missing
+* what next
+
+Why this doesn't appear to be sync???
+
