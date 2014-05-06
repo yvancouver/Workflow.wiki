@@ -14,4 +14,6 @@ Summary
 * [[06Mai2014]]
  
      * <strike>tar the analysis filer in data1, I don't know  from where it comes from</strike>.....
-     * Rerun post analysis perl script on the data1.
+     * <strike>Rerun post analysis perl script on the data1</strike>.
+     * Move old Analysis to data1,
+         * `rsync -zva --remove-source-files Project_Diag-excap* /data1/yvan/` 

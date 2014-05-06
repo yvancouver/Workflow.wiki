@@ -62,5 +62,6 @@ This produce these new files:
 
 Follow instructions form this [SPO](https://github.com/genevar/amg/wiki/Bed-files-creation)
 
-1. Download tables from Veronica's email in 
+1. Download tables from Veronica's email (new candidategenlist: CDG syndromer ) in /Volumes/Nor4GBExFAT/coverage/CDG_mart_export_v2_140414_verbog.xls
+2. Have a look at this [issue](https://github.com/genevar/amg/issues/126)
 
