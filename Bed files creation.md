@@ -1,0 +1,66 @@
+[SPO](https://github.com/genevar/amg/wiki/Bed-files-creation) 
+
+[linked to this issue](https://github.com/genevar/amg/issues/88)
+# New procedure for creating gene panel region files for e.g. coverage calculations
+
+1. Molecular biologists (e.g. Tove) uses Ensembl biomart to derive a list of *selected transcripts* for the genes in the gene panel. A tab-separated file containing the following columns is given to a biobinformatician:
+`chromosome, ensemblGeneStart, ensemblGeneEnd, geneSymbol, refseq, strand, band, ensemblGeneID, ensemblTranscriptID, ensemblTxStart, ensemblTxend`
+
+2. The bioinformatician runs the script `make_region_files.py`, that creates three files:
+    - transcripts.csv : One record per transcript with identifiers and exons. 
+                       eTranscriptID, exonStarts, exonEnds)) + '\n')
+    - targetRegions.bed : One record per coding exon (typically) for variantcalling.
+    - coverageRegions.bed : As targetRegions.bed, but for coverage regions.
+
+3. The files are put in the reference repository in their own folder specific to this version of the gene panel.
+	
+The script needs as input a standard *refGene* file from UCSC, available for download from the [UCSC table browser](http://genome.ucsc.edu/cgi-bin/hgTables?command=start).
+The script matches the RefSeq identifiers from the biomart file with the Refseqs in the refGene file. Multiple Refseqs with the same name in the refGene file can be candidate matches. The refGene Refseq with the smallest total absolute distance in txStart and txEnd is chosen. If multiple Refseqs with the same total txStart and txEnd distance is available, the first of such Refseqs is chosen. A warning is given if the distance in txStart and/or txEnd is greater than 200 bp. (This situation often occurs, as the Ensembl transcript start/stop is different from the Refseq start/stop, but the coding exons typically lie on the exact same positions.)
+
+The transcripts.csv file contains the following tab-separated columns: `chromosome, txStart, txEnd, refseqName, 0, strand, geneSymbol, eGeneID, eTranscriptID, exonStarts, exonEnds`. The exonStarts and exonEnds contain multiple comma-separated values. This file is the 'main' file describing a gene panel.
+
+The other region files are standard BED6 files. The name column follows the convention `gene__transcript__exon1` where exon count start at 1 and increase in the 5'->3' direction of the gene (i.e. strand-dependable). By default, only *coding* exons are used, but the numbering is according to all exons (coding/noncoding) in the refGene record. The order of apperance of the exons (not the numbering) is always in the 5'->3' direction of the forward strand (i.e. intervals are ordered left-to-right on forward strand). The names in the BED files are crucial for correct aggregation in the coverage calculation scripts.
+
+By default, the script creates two region files, a coverageRegions.bed file using coding exons and a 'slop' of 2, and a targetRegions.bed file using coding exons and a slop of 20.
+
+<h3> How I did it</h3>
+
+&nbsp;1. Need to adjust $PYTHONPATH to export PYTHONPATH=/Users/yvans/Home/workspace/amg **ONLY**!  
+&nbsp;2. Ask The Eidi for the ENSEMBL file for brca1/2 genes use in diagnostic  
+&nbsp;3. Save it in the working directory, mart_export_BRCA_08112013.xls  
+&nbsp;&nbsp;3.1. Change the biomart file's format  
+&nbsp;&nbsp;3.1.1. Need to change the the format of the file and according to Tony documentation should have these columns  
+&nbsp;&nbsp;&nbsp;3.1.2. Clear formating, URL and others  
+&nbsp;&nbsp;&nbsp;3.1.3. Remove  
+<PRE>
+         Ensembl Genes 73  
+         Homo sapiens genes GRCh37.p12  
+</PRE>
+&nbsp;&nbsp;&nbsp;3.1.4. Save as csv, but change field delimiter to **Tabs** and no Text delimiters  
+&nbsp;4. Get the bed file  
+&nbsp;&nbsp;4.1. Go To uses table http://genome.ucsc.edu/cgi-bin/hgTables?command=start  
+&nbsp;&nbsp;4.2. Select <b>track:</b>RefSeq Genes  
+&nbsp;&nbsp;4.3. <b>output format:</b> all fields from selected table  
+&nbsp;&nbsp;4.4. Press get output  
+&nbsp;&nbsp;4.5. Save the file in the working directory NM_000059_NM_007294_uscs_export  
+&nbsp;6. Run the code
+<PRE>
+> python ../scripts/make_region_files.py --biomartfile mart_export_BRCA_08112013.csv --refgene NM_000059_NM_007294_uscs_export --genepanel HBOC
+From 2 refseqNames, found total of 2 records in refGene. 0 names have duplicates.
+transcripts.csv and region files written to path '.'
+</PRE>
+This produce these new files:
+
+* HBOC_OUS_medGen_v01_b37.codingExons.bed
+* HBOC_OUS_medGen_v01_b37.codingExons.slop
+* HBOC_OUS_medGen_v01_b37.codingExons.slop
+* HBOC_OUS_medGen_v01_b37.codingExons.slop30.bed
+* HBOC_OUS_medGen_v01_b37.codingExons.slop50.bed
+
+
+[[06Mai2014]]
+
+Follow instructions form this [SPO](https://github.com/genevar/amg/wiki/Bed-files-creation)
+
+1. Download tables from Veronica's email in 
+

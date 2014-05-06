@@ -8,3 +8,10 @@ like in folder1 a .tar.gz !
 new command!
 
 for i in `ls ./`;do tar -cvzf ${i%/}.tar.gz ${i%/} ; done
+
+Summary
+
+* [[06Mai2014]]
+ 
+     * <strike>tar the analysis filer in data1, I don't know  from where it comes from</strike>.....
+     * Rerun post analysis perl script on the data1.
