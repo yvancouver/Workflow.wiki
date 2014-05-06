@@ -1,4 +1,4 @@
-[SPO](https://github.com/genevar/amg/wiki/Bed-files-creation) 
+[SPO](https://github.com/genevar/amgdoc/blob/dev/SOP/SOPApproval/Creation_of_region_files/SOP_001_Regionfiles.md)
 
 [linked to this issue](https://github.com/genevar/amg/issues/88)
 # New procedure for creating gene panel region files for e.g. coverage calculations
@@ -64,4 +64,47 @@ Follow instructions form this [SPO](https://github.com/genevar/amg/wiki/Bed-file
 
 1. Download tables from Veronica's email (new candidategenlist: CDG syndromer ) in /Volumes/Nor4GBExFAT/coverage/CDG_mart_export_v2_140414_verbog.xls
 2. Have a look at this [issue](https://github.com/genevar/amg/issues/126)
-
+3. remove the first 5 lines
+4. remove conditional formating
+5. save as csv
+6. open in TextWrangler to check, ok
+7. According to Tony, the script requires the columns in the following order for the HGMD file:
+    HGMD_ID, Disease, Variant, Class, GeneSymbol, Chromosome, Start, End, Strand
+8. Why this have been changed??? Veronica send a ensembl file which should have this order of columns
+    `chromosome, EnsemblGeneStart, EnsemblGeneEnd, HUGO geneSymbol, refseq, strand, band, EnsemblGeneID, EnsemblTranscriptID, transcriptionStart, transcriptionEnd, entrezID.`
+9. IMPORTANT the SOP should be updated because it will not work with the columns order specified in the SOP
+10. Change the file to contain only , HGMD_ID, Disease, Variant, Class, GeneSymbol, Chromosome, Start, End, Strand, 
+   The file provided by Veronica is not from the correct format
+11. Step 2 of the SOP should be skipped.....
+12. Step 3
+    * py /Users/yvans/Home/workspace/amg/scripts/make_region_files.py --biomartfile=./biomartexport --refgene=./refgeneUCSC --outputdir=./ --genepanel=genepanelName --version=01 --dict=./genomeDict
+<PRE>Traceback (most recent call last):
+  File "/Users/yvans/Home/workspace/amg/scripts/make_region_files.py", line 21, in <module>
+    from annotation.gene import refseq
+ImportError: No module named annotation.gene
+</PRE>
+    * Check PYTHONPATH
+    * Only the export PYTHONPATH=/Users/yvans/Home/workspace/amg should be uncomented
+    * py /Users/yvans/Home/workspace/amg/scripts/make_region_files.py --biomartfile=./biomartexport --refgene=./refgeneUCSC --outputdir=./ --genepanel=genepanelName --version=01 --dict=./genomeDict
+<pre>usage: make_region_files.py [-h] --biomartfile BIOMARTPATH --refgene
+                            REFGENEPATH [--outputdir OUTPUTDIRECTORYPATH]
+                            [--genepackage GENEPACKAGENAME]
+                            [--version GENEPACKAGEVERSION]
+make_region_files.py: error: unrecognized arguments: --genepanel=genepanelName --dict=./genomeDict
+</pre>
+    * py /Users/yvans/Home/workspace/amg/scripts/make_region_files.py --biomartfile=./CDG_mart_export_v2_140414_verbog.csv --refgene=./refgeneUCSC --outputdir=./ --genepanel=genepanelName --version=01 --dict=./genomeDict
+<pre>usage: make_region_files.py [-h] --biomartfile BIOMARTPATH --refgene
+                            REFGENEPATH [--outputdir OUTPUTDIRECTORYPATH]
+                            [--genepackage GENEPACKAGENAME]
+                            [--version GENEPACKAGEVERSION]
+make_region_files.py: error: unrecognized arguments: --genepanel=genepanelName --dict=./genomeDict
+</pre>
+    * py /Users/yvans/Home/workspace/amg/scripts/make_region_files.py --biomartfile=./CDG_mart_export_v2_140414_verbog.csv --refgene=./refgeneUCSC --outputdir=./ --genepanel=CDG --version=01 --dict=./genomeDict
+<pre>usage: make_region_files.py [-h] --biomartfile BIOMARTPATH --refgene
+                            REFGENEPATH [--outputdir OUTPUTDIRECTORYPATH]
+                            [--genepackage GENEPACKAGENAME]
+                            [--version GENEPACKAGEVERSION]
+make_region_files.py: error: unrecognized arguments: --genepanel=CDG --dict=./genomeDict
+</pre>
+    * I need files from the DataRepo
+    * ...
