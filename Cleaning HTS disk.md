@@ -17,3 +17,10 @@ Summary
      * <strike>Rerun post analysis perl script on the data1</strike>.
      * Move old Analysis to data1,
          * `rsync -zva --remove-source-files Project_Diag-excap* /data1/yvan/` 
+         
+* [[08Mai2014]]
+
+    * Move old Analysis to data1,
+         * `rsync -zva --remove-source-files Project_Diag-excap* /data1/yvan/`
+    * Compress Analysis
+         * rm -rf Analysis
