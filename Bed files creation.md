@@ -106,5 +106,61 @@ make_region_files.py: error: unrecognized arguments: --genepanel=genepanelName -
                             [--version GENEPACKAGEVERSION]
 make_region_files.py: error: unrecognized arguments: --genepanel=CDG --dict=./genomeDict
 </pre>
-    * I need files from the DataRepo
-    * ...
+    * I need files from the DataRepo...
+
+[[08Mai2014]]
+
+###Update DataRepo
+* Update DataRepo with GitHub for Mac 
+    * cd /Volumes/Analysis/dataDistro_r01_d01_LocalCopy/
+    * /Users/yvans/Home/workspace/amg/repos/dataDistroToLocalCopy.bash -e /Volumes/refdata/dataDistro_r01_d01 /Volumes/Analysis/dataDistro_r01_d01_LocalCopy
+
+####Run the code
+<pre>
+py /Users/yvans/Home/workspace/amg/scripts/make_region_files.py
+--biomartfile=./CDG_mart_export_v2_140414_verbog.csv
+--refgene=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/funcAnnot/refSeq/refGene_131119.tab 
+--outputdir=./
+--genepanel=CDG 
+--version=01 
+--dict=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/genomic/gatkBundle_2.5/human_g1k_v37_decoy.dict
+</pre>
+Some warnings
+<pre>
+/Users/yvans/Home/workspace/amg/scripts/make_region_files.py:91: UserWarning: Note that Refseq NM_006765 is far away from Ensembl txStart/stop (distances 196 and 2190)
+  warnings.warn("Note that Refseq {} is far away from Ensembl txStart/stop (distances {} and {})".format(rsName, abs(rs.start-txStart), abs(rs.stop - txEnd)))
+/Users/yvans/Home/workspace/amg/scripts/make_region_files.py:91: UserWarning: Note that Refseq NM_024105 is far away from Ensembl txStart/stop (distances 0 and 2977)
+  warnings.warn("Note that Refseq {} is far away from Ensembl txStart/stop (distances {} and {})".format(rsName, abs(rs.start-txStart), abs(rs.stop - txEnd)))
+/Users/yvans/Home/workspace/amg/scripts/make_region_files.py:91: UserWarning: Note that Refseq NM_178862 is far away from Ensembl txStart/stop (distances 209 and 1556)
+  warnings.warn("Note that Refseq {} is far away from Ensembl txStart/stop (distances {} and {})".format(rsName, abs(rs.start-txStart), abs(rs.stop - txEnd)))
+/Users/yvans/Home/workspace/amg/scripts/make_region_files.py:91: UserWarning: Note that Refseq NM_024740 is far away from Ensembl txStart/stop (distances 717 and 4089)
+  warnings.warn("Note that Refseq {} is far away from Ensembl txStart/stop (distances {} and {})".format(rsName, abs(rs.start-txStart), abs(rs.stop - txEnd)))
+/Users/yvans/Home/workspace/amg/scripts/make_region_files.py:91: UserWarning: Note that Refseq NM_033087 is far away from Ensembl txStart/stop (distances 8 and 942)
+  warnings.warn("Note that Refseq {} is far away from Ensembl txStart/stop (distances {} and {})".format(rsName, abs(rs.start-txStart), abs(rs.stop - txEnd)))
+/Users/yvans/Home/workspace/amg/scripts/make_region_files.py:91: UserWarning: Note that Refseq NM_019109 is far away from Ensembl txStart/stop (distances 10 and 1985)
+  warnings.warn("Note that Refseq {} is far away from Ensembl txStart/stop (distances {} and {})".format(rsName, abs(rs.start-txStart), abs(rs.stop - txEnd)))
+/Users/yvans/Home/workspace/amg/scripts/make_region_files.py:91: UserWarning: Note that Refseq NM_152713 is far away from Ensembl txStart/stop (distances 0 and 332)
+  warnings.warn("Note that Refseq {} is far away from Ensembl txStart/stop (distances {} and {})".format(rsName, abs(rs.start-txStart), abs(rs.stop - txEnd)))
+From 26 refseqNames, found total of 26 records in refGene. 0 names have duplicates.
+transcripts.csv and region files written to path './'
+</pre>
+### Create hgmd.bed file
+No hgmd.bed was made
+
+### Bundle all
+* mkdir CDG_OUS_medGen_v01_b37
+* mv CDG_OUS_medGen_v01_b37.* CDG_OUS_medGen_v01_b37/
+* mv CDG_mart_export_v2_140414_verbog.* CDG_OUS_medGen_v01_b37/
+* cp CDG_OUS_medGen_v01_b37/CDG_mart_export_v2_140414_verbog.xls CDG_OUS_medGen_v01_b37/Ensembl_biomart_export.xls
+* cp -r CDG_OUS_medGen_v01_b37 /Volumes/data.odin/common/clinicalGenePanels
+* cd /Volumes/data.odin/common/clinicalGenePanels/CDG_OUS_medGen_v01_b37
+* ln -s CDG_OUS_medGen_v01_b37.codingExons.slop2.bed coverageRegions.bed
+
+## Some checks
+Check if the number of genes is the same in bed and csv files
+`CDG_OUS_medGen_v01_b37 yvans$ cut -f4 CDG_OUS_medGen_v01_b37.codingExons.bed |cut -d'_' -f1|sort |uniq |grep -v "#"|wc -l; cut -f4 CDG_mart_export_v2_140414_verbog.csv |wc -l`
+
+      26
+      26
+
+Open IGV to check the .slope50 file everything seems alright.
