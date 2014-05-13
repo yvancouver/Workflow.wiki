@@ -164,3 +164,6 @@ Check if the number of genes is the same in bed and csv files
       26
 
 Open IGV to check the .slope50 file everything seems alright.
+
+[[12mai2014]]
+
