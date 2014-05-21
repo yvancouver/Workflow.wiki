@@ -167,3 +167,209 @@ Open IGV to check the .slope50 file everything seems alright.
 
 [[12mai2014]]
 
+
+Had to update some packages in R
+> source("http://bioconductor.org/biocLite.R")
+> biocLite("BiocUpgrade")
+``` BioC_mirror: http://bioconductor.org
+Using Bioconductor version 2.13 (BiocInstaller 1.12.1), R version 3.0.2.
+Old packages: 'boot', 'caTools', 'class', 'cluster', 'foreign', 'gdata',
+  'gplots', 'gsalib', 'gtools', 'KernSmooth', 'lattice', 'MASS', 'Matrix',
+  'mgcv', 'nlme', 'nnet', 'plyr', 'reshape', 'reshape2', 'rpart', 'scales',
+  'spatial', 'survival'
+Update all/some/none? [a/s/n]: a
+also installing the dependency ‘Rcpp’
+
+```
+
+Install Gviz
+
+> biocLite("Gviz")
+``` Using Bioconductor version 2.13 (BiocInstaller 1.12.1), R version 3.0.2.
+Installing package(s) 'Gviz'
+also installing the dependencies ‘Formula’, ‘XML’, ‘zlibbioc’, ‘RCurl’, ‘DBI’, ‘RSQLite’, ‘Hmisc’, ‘IRanges’, ‘XVector’, ‘rtracklayer’, ‘biomaRt’, ‘GenomicRanges’, ‘AnnotationDbi’, ‘Biobase’, ‘BiocGenerics’, ‘GenomicFeatures’, ‘BSgenome’, ‘Biostrings’, ‘biovizBase’, ‘Rsamtools’, ‘latticeExtra’
+
+```
+Install Hmisc
+
+> install.packages("Hmisc")
+
+Install Ghostscript
+
+pcus572:CDG_OUS_medGen_v01_b37 yvans$ sudo port install ghostscript
+
+
+Then run the multisample.py script
+
+``` pcus572:CDG_OUS_medGen_v01_b37 yvans$ py /Users/yvans/Home/workspace/amg/variantcalling/qc/coverage/analysis/multisample_coverage.py --bampathsfile /Users/yvans/Home/workspace/amg/variantcalling/qc/coverage/analysis/sampleList.txt  --outputdir /Users/yvans/Home/workspace/amg/clinicalGenePanels/CDG_OUS_medGen_v01_b37/
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/Bindevev/Sample_Diag-excap17-13000109502-KIT-AI50Mbv5.131009_7001448_0224_BC2G61ACXX/060_delivery/Sample_Diag-excap17-13000109502-KIT-AI50Mbv5.131009_7001448_0224_BC2G61ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000109502 (1/18)
+
+Sample 13000109502 : Getting coveragePerBasepair
+
+Sample 13000109502 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/Bindevev/Sample_Diag-excap17-13000055302-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX/060_delivery/Sample_Diag-excap17-13000055302-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000055302 (2/18)
+
+Sample 13000055302 : Getting coveragePerBasepair
+
+Sample 13000055302 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/Bindevev/Sample_Diag-excap17-13000109502-KIT-AI50Mbv5.131009_7001448_0224_BC2G61ACXX/060_delivery/Sample_Diag-excap17-13000109502-KIT-AI50Mbv5.131009_7001448_0224_BC2G61ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000109502 (3/18)
+
+Sample 13000109502 : Getting coveragePerBasepair
+
+Sample 13000109502 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/Bindevev/Sample_Diag-excap17-13000703501-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX/060_delivery/Sample_Diag-excap17-13000703501-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000703501 (4/18)
+
+Sample 13000703501 : Getting coveragePerBasepair
+
+Sample 13000703501 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/Bindevev/Sample_Diag-excap17-13000766100-KIT-
+
+AI50Mbv5.131009_7001448_0223_AC2G2UACXX/060_delivery/Sample_Diag-excap17-13000766100-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000766100 (5/18)
+
+Sample 13000766100 : Getting coveragePerBasepair
+
+Sample 13000766100 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/Bindevev/Sample_Diag-excap17-13000766800-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX/060_delivery/Sample_Diag-excap17-13000766800-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000766800 (6/18)
+
+Sample 13000766800 : Getting coveragePerBasepair
+
+Sample 13000766800 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/Bindevev/Sample_Diag-excap18-13000427703-KIT-AI50Mbv5.131127_D00132_0057_BC36K4ACXX/060_delivery/Sample_Diag-excap18-13000427703-KIT-AI50Mbv5.131127_D00132_0057_BC36K4ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000427703 (7/18)
+
+Sample 13000427703 : Getting coveragePerBasepair
+
+Sample 13000427703 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/Bindevev/Sample_Diag-excap18-13000630901-KIT-AI50Mbv5.131127_D00132_0057_BC36K4ACXX/060_delivery/Sample_Diag-excap18-13000630901-KIT-AI50Mbv5.131127_D00132_0057_BC36K4ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000630901 (8/18)
+
+Sample 13000630901 : Getting coveragePerBasepair
+
+Sample 13000630901 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap17-13000657400-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX/060_delivery/Sample_Diag-excap17-13000657400-KIT-AI50Mbv5.131009_7001448_0223_AC2G2UACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000657400 (9/18)
+
+Sample 13000657400 : Getting coveragePerBasepair
+
+Sample 13000657400 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-D09-3034-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-D09-3034-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName D09 (10/18)
+
+Sample D09 : Getting coveragePerBasepair
+
+Sample D09 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-13000644201-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-13000644201-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000644201 (11/18)
+
+Sample 13000644201 : Getting coveragePerBasepair
+
+Sample 13000644201 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-13000601601-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-13000601601-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000601601 (12/18)
+
+Sample 13000601601 : Getting coveragePerBasepair
+
+Sample 13000601601 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-13000526402-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-13000526402-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000526402 (13/18)
+
+Sample 13000526402 : Getting coveragePerBasepair
+
+Sample 13000526402 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-13000242803-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-13000242803-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000242803 (14/18)
+
+Sample 13000242803 : Getting coveragePerBasepair
+
+Sample 13000242803 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-13000550100-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-13000550100-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000550100 (15/18)
+
+Sample 13000550100 : Getting coveragePerBasepair
+
+Sample 13000550100 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-13000435202-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-13000435202-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000435202 (16/18)
+
+Sample 13000435202 : Getting coveragePerBasepair
+
+Sample 13000435202 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-13000413500-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-13000413500-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000413500 (17/18)
+
+Sample 13000413500 : Getting coveragePerBasepair
+Sample 13000413500 : Calculating regions with low coverage
+
+Calling coverage_qc.py on bamPath /Volumes/data1.odin/001_exome/diagnosticSamples/EE/Sample_Diag-excap16-13000378300-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX/060_delivery/Sample_Diag-excap16-13000378300-KIT-AI50Mbv5.130906_SN586_0177_AC2730ACXX.all.realigned.markDup.baseQreCali.bam  sampleName 13000378300 (18/18)
+
+Sample 13000378300 : Getting coveragePerBasepair
+
+Sample 13000378300 : Calculating regions with low coverage
+
+```
+
+Then run the R script
+
+pcus572:CDG_OUS_medGen_v01_b37 yvans$ Rscript /Users/yvans/Home/workspace/amg/variantcalling/qc/coverage/analysis/coverage_analysis.R
+
+```
+Loading required package: ggplot2
+Loading required package: methods
+Loading required package: Gviz
+Loading required package: grid
+Loading required package: Hmisc
+Loading required package: lattice
+Loading required package: survival
+Loading required package: splines
+Loading required package: Formula
+
+Attaching package: ‘Hmisc’
+
+The following objects are masked from ‘package:base’:
+
+    format.pval, round.POSIXt, trunc.POSIXt, units
+
+Loading required package: gtools
+null device
+          1
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.
+    7.0    91.5   122.0   144.0   165.0  1621.0
+null device
+          1
+ALG6  Loading required package: parallel
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:parallel’:
+
+    clusterApply, clusterApplyLB, clusterCall, clusterEvalQ,
+    clusterExport, clusterMap, parApply, parCapply, parLapply,
+    parLapplyLB, parRapply, parSapply, parSapplyLB
+
+The following object is masked from ‘package:Hmisc’:
+
+    combine
+
+The following object is masked from ‘package:stats’:
+
+    xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, append, as.data.frame, as.vector, cbind, colnames,
+    duplicated, eval, evalq, Filter, Find, get, intersect, is.unsorted,
+    lapply, Map, mapply, match, mget, order, paste, pmax, pmax.int,
+    pmin, pmin.int, Position, rank, rbind, Reduce, rep.int, rownames,
+    sapply, setdiff, sort, table, tapply, union, unique, unlist
+
+ALG1  ALG13  STT3B  DPM1  null device
+          1
+```
+
+Create a folder on odin Coverage Result
