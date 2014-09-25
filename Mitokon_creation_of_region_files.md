@@ -57,6 +57,11 @@ Ensembl biomart, in-house scripts that create region files, a terminal, and opti
     --genepanel=CDG_test \ # **Name of the gene package**
     --version=00 \ # **Version number**
     --dict=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/genomic/gatkBundle_2.5/human_g1k_v37_decoy.dict # **Dictionary index from the reference genome**
+   > python /Users/yvans/Home/workspace/amg/scripts/make_region_files.py --biomartfile=./Mitokondriesykdommer_v2_mart_export_tskodje_240914_corrected.csv --refgene=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/funcAnnot/refSeq/refGene_131119.tab --outputdir=./ --genepanel=CDG_test --version=01 --dict=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/genomic/gatkBundle_2.5/human_g1k_v37_decoy.dict # Dictionary index from the reference genome
+Traceback (most recent call last):
+  File "/Users/yvans/Home/workspace/amg/scripts/make_region_files.py", line 25, in <module>
+    from variantcalling.qc.coverage import regionidentifier
+ImportError: cannot import name regionidentifier
    </pre>  
 	
     The biomart file is the file from Ensembl, whereas the refgene file is the standard refGene table from the UCSC Genome browser. The lastest file in the common data repo should be used.
