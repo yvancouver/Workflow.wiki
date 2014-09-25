@@ -2,4 +2,8 @@ from http://stackoverflow.com/questions/4561895/how-to-recursively-find-the-late
 
 find . -type f -exec stat -f "%m %N" {} \; | sort -n | tail -1 | cut -f2- -d" "
 
-this need to be check
+this need to be check  
+
+On loki :  
+
+    find . -type f -exec stat --format "%n %x" {} \; |sort -k2 |tail -n 10 |cut -d' ' -f1
