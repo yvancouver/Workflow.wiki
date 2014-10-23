@@ -37,8 +37,7 @@ Ensembl biomart, in-house scripts that create region files, a terminal, and opti
 	
 	If you are not using emacs the unix **tr** command can be use. Simply type in a terminal:  
 	 
-	```tr  '\r' '\n'  < originalFile.txt > correctedFile.txt```
-    ```tr '\r' \'n\' < Mitokondriesykdommer_v2_mart_export_tskodje_240914.csv > Mitokondriesykdommer_v2_mart_export_tskodje_240914_corrected.csv```
+	```tr '\r' \'n\' < Mitokondriesykdommer_v2_mart_export_tskodje_240914.csv > Mitokondriesykdommer_v2_mart_export_tskodje_240914_corrected.csv```
 
 	
 2. ~~Creation of an empty HGMD.bed file~~
@@ -47,39 +46,34 @@ Ensembl biomart, in-house scripts that create region files, a terminal, and opti
     
     ~~`touch HGMD.bed`~~
 
-3. Create region files from Ensembl biomart file
+3. Create region files from Ensembl biomart file, *Make sure that the file is tab separated and NOT comma*
     The bioinformatician runs the script `make_region_files.py` like this:
 	<pre>
-	python make_region_files.py \
-    --biomartfile=./correctd_file.txt \ # **corrected export file from Ensembl**
+	python /Users/yvans/Home/workspace/amg/scripts/make_region_files.py \
+    --biomartfile=./Mitokondriesykdommer_v2_mart_export_tskodje_240914_corrected_minuslast3col_corrected.csv \ # **corrected export file from Ensembl**
     --refgene=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/funcAnnot/refSeq/refGene_131119.tab \ # **RefSeq export file from UCSC**
     --outputdir=./ \ # **Where one want to save the region file**
-    --genepanel=CDG_test \ # **Name of the gene package**
-    --version=00 \ # **Version number**
+    --genepanel=Mitokon_test \ # **Name of the gene package**
+    --version=01 \ # **Version number**
     --dict=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/genomic/gatkBundle_2.5/human_g1k_v37_decoy.dict # **Dictionary index from the reference genome**
-   > python /Users/yvans/Home/workspace/amg/scripts/make_region_files.py --biomartfile=./Mitokondriesykdommer_v2_mart_export_tskodje_240914_corrected.csv --refgene=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/funcAnnot/refSeq/refGene_131119.tab --outputdir=./ --genepanel=CDG_test --version=01 --dict=/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/genomic/gatkBundle_2.5/human_g1k_v37_decoy.dict # Dictionary index from the reference genome
-Traceback (most recent call last):
-  File "/Users/yvans/Home/workspace/amg/scripts/make_region_files.py", line 25, in <module>
-    from variantcalling.qc.coverage import regionidentifier
-ImportError: cannot import name regionidentifier
    </pre>  
 	
     The biomart file is the file from Ensembl, whereas the refgene file is the standard refGene table from the UCSC Genome browser. The lastest file in the common data repo should be used.
 	The versioning starts at 01 and proceeds as 02, 03.. if the gene panel is updated. The genomeDict is the file from the common datarepo that defines a sorting order.
 
-4. Create INI files from the BED region files (can be skipped)
-    For each BED file produced, run the following script:
+4. ~~Create INI files from the BED region files (can be skipped)~~
+    ~~For each BED file produced, run the following script:~~
 	
-    `bedToInterval.bash genome.dict bedfile.bed`  
+    ~~`bedToInterval.bash genome.dict bedfile.bed`  ~~
     
-    This command can run the scrypt for every bed file and saving the output to errMake_INI_files:  
-    <pre>
-    for i in ` ls *bed ` ; \ ]
-    do echo "for file "$i ;echo ; \
-    /Users/yvans/Home/workspace/amg/repos/bedToInterval.bash  \
-    /Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/genomic/gatkBundle_2.5/human_g1k_v37_decoy.dict $i ; \
-    echo;echo;done &> errMake_INI_files
-    </pre>
+    ~~This command can run the scrypt for every bed file and saving the output to errMake_INI_files:  ~~
+    ~~<pre>~~
+    ~~for i in ` ls *bed ` ; \ ]~~
+    ~~do echo "for file "$i ;echo ; \~~
+    ~~/Users/yvans/Home/workspace/amg/repos/bedToInterval.bash  \~~
+    ~~/Volumes/Analysis/dataDistro_r01_d01_LocalCopy/b37/genomic/gatkBundle_2.5/human_g1k_v37_decoy.dict $i ; \~~
+    ~~echo;echo;done &> errMake_INI_files~~
+    ~~</pre>~~
     
 5. Place files in gene panel directory
     All files produced, including the original Ensembl biomart file and the hgmd.bed  are put in github under the genepanels directory, in their own subdirectory specific to this version of the gene panel.

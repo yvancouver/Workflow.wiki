@@ -22,3 +22,19 @@
 | Sample_Diag-excap28-14000520100dup-Bindevev-v01-KIT-Av5  | failed run|
 | Sample_Diag-excap28-13000291602dup-Bindevev-v01-KIT-Av5  | failed run |
 | Sample_Diag-excap28-13001005002dup-EEogPU-v01-KIT-Av5  | failed run|
+
+  
+Move Failed run to failed run folder:  
+<PRE>
+01/10/14 13:43:49 mkdir /data/diag/diagInternal/samples/NotToBeRunOrFailedRun
+01/10/14 13:43:55 ls -d /data/diag/diagInternal/samples/NotToBeRunOrFailedRun/
+01/10/14 13:43:57 ls -d /data/diag/diagInternal/samples/NotToBeRunOrFailedRun
+01/10/14 13:44:15 chgrp ous-diag /data/diag/diagInternal/samples/NotToBeRunOrFailedRun
+01/10/14 13:44:23 chmod 770 /data/diag/diagInternal/samples/NotToBeRunOrFailedRun
+01/10/14 13:44:26 ls -ld /data/diag/diagInternal/samples/NotToBeRunOrFailedRun
+01/10/14 13:44:44 mv /data/diag/diagInternal/samples/140822_D00132_0086_AC4073ANXX/Unaligned_lane123456/140822_D00132.A.Project_Diag-excap28-2014-08-21/Sample_Diag-excap28-NA12878-EEogPU-v01-KIT-Av5/ /data/diag/diagInternal/samples/NotToBeRunOrFailedRun/
+01/10/14 13:46:24 mv /data/diag/diagInternal/samples/140822_D00132_0086_AC4073ANXX/Unaligned_lane123456/140822_D00132.A.Project_Diag-excap28-2014-08-21/Sample_Diag-excap28-13001005002-EEogPU-v01-KIT-Av5/ /data/diag/diagInternal/samples/NotToBeRunOrFailedRun/
+01/10/14 13:49:15 mv /data/diag/diagInternal/samples/140822_D00132_0086_AC4073ANXX/Unaligned_lane123456/140822_D00132.A.Project_Diag-excap28-2014-08-21/Sample_Diag-excap28-14000520100dup-Bindevev-v01-KIT-Av5/ /data/diag/diagInternal/samples/NotToBeRunOrFailedRun/
+01/10/14 13:56:28 mv /data/diag/diagInternal/samples/140822_D00132_0086_AC4073ANXX/Unaligned_lane123456/140822_D00132.A.Project_Diag-excap28-2014-08-21/Sample_Diag-excap28-13000291602dup-Bindevev-v01-KIT-Av5/ /data/diag/diagInternal/samples/NotToBeRunOrFailedRun/
+01/10/14 13:57:57 mv /data/diag/diagInternal/samples/140822_D00132_0086_AC4073ANXX/Unaligned_lane123456/140822_D00132.A.Project_Diag-excap28-2014-08-21/Sample_Diag-excap28-13001005002dup-EEogPU-v01-KIT-Av5/ /data/diag/diagInternal/samples/NotToBeRunOrFailedRun/
+</PRE>
