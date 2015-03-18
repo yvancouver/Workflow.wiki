@@ -6,4 +6,4 @@ this need to be check
 
 On loki :  
 
-    find . -type f -exec stat --format "%n %x" {} \; |sort -k2 |tail -n 10 |cut -d' ' -f1
+    find . -type f -exec stat --format "%n %y" {} \; |sort -k2 |tail -n 10 |cut -d' ' -f1

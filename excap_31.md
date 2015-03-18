@@ -10,7 +10,7 @@
 |**13000080601-EEogPU**| **1**  | **NA** | 13/10/14 18:42 | 14/10/14 09:44:43 | 15/10/14 11:11:40 | 15/10/14 11:17:48 | 16/10/14 06:22:00 | 1 failed rs33910368 | 21/10/14 08:00:00 |
 |**14000672201-EEogPU**| **1**  | **NA** | 13/10/14 18:42 | 15/10/14 23:40:37 | 16/10/14 22:28:54 | 17/10/14 10:37:37 | 18/10/14 09:37:30 | OK | 21/10/14 08:00:00 |
 |**14000680301-EEogPU**| **1**  | **NA** | 13/10/14 18:42 | 16/10/14 22:28:54 | 17/10/14 23:36:30 | 18/10/14 13:10:08 | 19/10/14 07:42:06 | OK | 21/10/14 08:00:00 |
-|14000694201-EEogPU    | **1**  | NA     | 13/10/14 18:42 | 17/10/14 23:36:31 | 19/10/14 00:53:47 | 19/10/14 15:12:21 |                   | ? | ? |
+|14000694201-EEogPU    | **1**  | NA     | 13/10/14 18:42 | 17/10/14 23:36:31 | 19/10/14 00:53:47 | 19/10/14 15:12:21 | 27/10/14 11:35:58 | 2 failed rs257376 rs3851 |  |
 |**14000701801-EEogPU**| **2**  | **NA** | 13/10/14 18:42 | 15/10/14 03:24:47 | 16/10/14 03:03:40 | 16/10/14 08:25:00 | 17/10/14 04:39:25 | 3 failed rs1137288 rs1700490 rs3851 | 21/10/14 08:00:00 |
 |**14000718001-EEogPU**| **2**  | **NA** | 13/10/14 18:42 | 16/10/14 03:03:41 | 17/10/14 04:37:56 | 17/10/14 10:40:25 | 18/10/14 09:47:49 | OK | 21/10/14 08:00:00 |
 |**14000723501-EEogPU**| **2**  | **NA** | 13/10/14 18:42 | 17/10/14 04:37:56 | 18/10/14 05:51:47 | 18/10/14 13:12:45 | 19/10/14 07:52:55 | OK | 21/10/14 08:00:00 |
@@ -74,3 +74,10 @@ grep: 030_calculateHsMetrics/calculateHsMetrics.easy.txt: No such file or direct
 Use of uninitialized value $pfuqReadsAligned in division (/) at /data/diag/diagInternal/diagnosticBundle/script/amg_test/variantcalling/pipeline/pipeline_current/variantCallingPipeline.pl line 374.
 Illegal division by zero at /data/diag/diagInternal/diagnosticBundle/script/amg_test/variantcalling/pipeline/pipeline_current/variantCallingPipeline.pl line 374.
 </pre>
+
+
+#### 27/10/2014  
+
+delete /data/diag/diagInternal/samples/141003_7001448.A.Project_Diag-excap31-2014-09-26/Sample_Diag-excap31-14000694201-EEogPU-v01-KIT-Av5/030_postAlignQC
+
+and rerun
