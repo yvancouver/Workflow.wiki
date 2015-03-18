@@ -1,0 +1,116 @@
+How To run the variant calling pipeline.
+
+This procedure could be divided in three main part
+1. Mapping the reads
+Need to mount runScratch
+smb://192.168.1.101:/runScratch/
+Need to mount condor partition
+smb://192.168.1.32/condor_sh/projects/
+Create a folder with the Project name on condor.
+If the Project name is Project_Diag-excap20-2014-02-24
+cd /condor_sh/projects
+mkdir Project_Diag-excap20-2014-02-24
+Copy across the project
+
+rsync -rRuaP /Volumes/runScratch/140305_D00132_0066_AC3U4PACXX/Unaligned_lane245678/140305_D00132.A.Proje
+Change ownership
+log into tor
+change to root
+su
+root@tor:/condor_sh/projects #chmod -R 777 Project_Diag-excap20-2014-02-24/
+root@tor:/condor_sh/projects #chown -R SBSUser:SBSUser Project_Diag-excap20-2014-02-24/
+log out
+run the perl script (generateCMDmappingCondor.pl) to prepare the condor job
+
+perl /Volumes/data.odin/diagnosticBundle/script/amg/variantcalling/pipeline/pipeline_current/generateCMDmappi
+The script will ask you some questions:
+After checking that you have changed the ownership on condor, it will ask you the name of the project. Here a snippet of
+the script questions
+
+
+After all the files have been transferred, Input the project name, in this case - Project_Diagexcap20-2014-02-24
+
+Making the folder structure in the condor required data structure and generate mapping command
+s (saved in commandMapping.bash under each sample/data) ......
+
+A sample configuration file (sampleMac.conf) is also generated in the same folder to start fur
+ther analysis after alignment
+
+A group configuration file (groupMac.conf) is generated under the Project folder, which can be
+used for running analysis on a batch of samples
+
+Please input the full path to the diagnosticBundle, the default is "/Volumes/data.odin/diagnos
+ticBundle" if you just press return
+
+Please input the full path to the dataDistro, the default is "/Volumes/data.odin/diagnosticBun
+dle/refData/dataDistro_r01_d01_diag" if you just press return
+
+Please input the full path to the script folder (git local copy), the default is "/Volumes/dat
+a.odin/diagnosticBundle/script/amg/variantcalling/pipeline/pipeline_current" if you just press
+return
+
+Please input the full path to the software folder, the default is "/Volumes/data.odin/diagnost
+icBundle/tools" if you just press return
+
+start condor job
+log on Tor
+run for each Samples the commandMapping.bash located in the data directory.
+cd /condor_sh /projects/Project_Diag-excap20-2014-02-24
+bash SampleXXXXX/data/commandMapping.bash
+Check results
+Mapping takes around 10 hours on the current setup, once the mapping finished the mapping directory should be
+around 80-100 GB. One can also have a look into the /mapping/log directory where collectAlignmentSummary,
+bam.out and sam.out files should end with Runtime.totalMemory()= some numbers.
+2. Starting the variant calling
+on the working machine, create a directory named after the project name.
+mkdir Project_Diag-excap20-2014-02-24
+Move into the newly created directory and start the pipeline by calling the runGroupPipeline.pl with the group.conf as an
+argument.
+cd Project_Diag-excap20-2014-02-24
+
+perl /Volumes/data.odin/diagnosticBundle/script/amg/variantcalling/pipeline/pipeline_current/runGroupPipeline
+One can redirect the output of the script to an file by using
+
+
+perl /Volumes/data.odin/diagnosticBundle/script/amg/variantcalling/pipeline/pipeline_current/runGroupPipeline
+3. Checks
+The fastest way of checking if everything went well is to check the size and/or the content of the files starting with err*. Most
+of them should be empty or ending with the line Runtime.totalMemory()= some numbers.
+Here is the list of file which should be empty if the process went well:
+errIndelRealigner
+errRealignerTargetCreator
+errAnalyzeCovariates
+errBaseRecalibratorPost
+errBaseRecalibratorPre
+errPrintReads
+errSelectVariantsIndel
+errSelectVariantsSNP
+errSnpFingerPrintingTestUnifiedGenotyper
+errUnifiedGenotyper
+errCombineVariants
+errVariantFiltrationIndel
+errVariantRecalibratorSNP
+
+And the files which should end with the Runtime.totalMemory() line
+errMarkDup
+errCollectAlignmentSummaryMetrics
+errCollectInsertSizeMetrics
+errCalculateHsMetrics
+errConvert2annovarAll
+errConvert2annovarInCand
+errTableAnnovarAll
+errTableAnnovarInCand
+
+If the pipeline crashes, one can restart it and it should pick up where it has been stopped.
+For the fingerprinting test, the scripts are incorporated in the variant calling pipeline. If any of the tests fail the result file will
+have the _NEED_REVIEW extension and one should open the file to check the problem. The file is located in :
+Project_Diag-excap20-2014-02-24/SampleXXX/070_QC/
+4. What should be done after that.
+Once the variant calling pipeline has finish and all checks have been done, the last steps is to run the postProcess.pl script
+from the project folder.
+```perl /Volumes/data.odin/diagnosticBundle/script/amg/variantcalling/pipeline/pipeline_current/postProcess.pl The script will
+check , rename and delete redundant files in the different Sample folder. Once the script finish, one can safely transfer the
+Sample folders to their respective location on odin or loki?
+
+
+
